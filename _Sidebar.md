@@ -8,7 +8,7 @@
 
 #### Analisis de resultados
 
-- [Pros y contras Kraken](Historias-de-Usuario-Diego-Garcia)
-- [Pros y contras Cypress](Historias-de-Usuario-Oscar-Cortes)
+- [Pros y contras Kraken](Pros-y-contras-de-herramienta-Kraken)
+- [Pros y contras Cypress](Pros-y-contras-de-herramienta-Cypress)
 
 ---
