@@ -1,6 +1,6 @@
 #### Generalidades 
 
-- [Ambientes de Ghost](Modelo-Conceptual-Unificado)
+- [Ambientes de Ghost](Ambientes-Ghost)
 - [Escenarios de Prueba](Modelo-conceptual-Diego-Garcia)
 - [Funcionalidades](Modelo-Conceptual-Oscar-Cortes)
 
