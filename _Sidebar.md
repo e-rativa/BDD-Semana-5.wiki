@@ -12,7 +12,7 @@
 - [Pros y contras Kraken](Pros-y-contras-de-herramienta-Kraken)
 - [Pros y contras Cypress](Pros-y-contras-de-herramienta-Cypress)
 - [Pros y contras ResembleJS](Pros-y-contra-ResembleJS)
-- [Pros y contras BackStopJs](Pros-y-contra-BackStopJs)
+- [Pros y contras BackStopJs](Pros-y-contras-BackStopJs)
 
 ---
 
