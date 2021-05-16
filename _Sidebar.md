@@ -19,5 +19,6 @@
 #### Resultados
 
 - [Resultados Semana 5](Resultados-obtenidos-Semana-5)
+- [Resultados Semana 6](Resultados-obtenidos-Semana-6)
 
 ---
