@@ -15,7 +15,6 @@
 
 #### Resultados
 
-- [Resultados Cypress Semana 5](Pros-y-contras-de-herramienta-Kraken)
-- [Resultados Kraken Semana 5](Pros-y-contras-de-herramienta-Cypress)
+- [Resultados Semana 5]()
 
 ---
