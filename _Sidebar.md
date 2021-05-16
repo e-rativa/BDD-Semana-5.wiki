@@ -1,8 +1,8 @@
-#### Modelo Conceptual
+#### Generalidades 
 
-- [Modelo conceptual Diego Garcia](Modelo-conceptual-Diego-Garcia)
-- [Modelo conceptual Oscar Cortes](Modelo-Conceptual-Oscar-Cortes)
-- [Modelo Conceptual Unificado](Modelo-Conceptual-Unificado)
+- [Ambientes de Ghost](Modelo-Conceptual-Unificado)
+- [Escenarios de Prueba](Modelo-conceptual-Diego-Garcia)
+- [Funcionalidades](Modelo-Conceptual-Oscar-Cortes)
 
 ---
 
