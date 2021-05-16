@@ -3,7 +3,7 @@
 - [Ambientes de Ghost](Ambientes-Ghost)
 - [Funcionalidades](Funcionalidades)
 - [Escenarios de Prueba Semana 5](Escenarios-de-prueba)
-- [Escenarios de Prueba Semana 6](Escenarios-de-prueba)
+- [Escenarios de Prueba Semana 6](Escenario-de-prueba-Semana-6)
 
 ---
 
