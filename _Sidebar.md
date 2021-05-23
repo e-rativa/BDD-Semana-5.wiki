@@ -4,7 +4,7 @@
 - [Funcionalidades](Funcionalidades)
 - [Escenarios de Prueba Semana 5](Escenarios-de-prueba)
 - [Escenarios de Prueba Semana 6](Escenario-de-prueba-Semana-6)
-- [Estrategias usadas para la semana-7](Estrategias-usadas-para-la-semana-7) 
+- [Estrategias usadas para la semana 7](Estrategias-usadas-para-la-semana-7) 
 
 ---
 
