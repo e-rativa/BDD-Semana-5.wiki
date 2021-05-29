@@ -15,9 +15,9 @@
 - [Pros y contras Cypress](Pros-y-contras-de-herramienta-Cypress)
 - [Pros y contras ResembleJS](Pros-y-contra-ResembleJS)
 - [Pros y contras BackStopJs](Pros-y-contras-BackStopJs)
-- [Pros y contras Monkeys]()
-- [Pros y contras Rippers]()
-- [Pros y contras Estrategias de generacion de datos]()
+- [Pros y contras Monkeys](Pros-y-contras-Monkeys)
+- [Pros y contras Rippers](Pros-y-contras-Rippers)
+- [Pros y contras Estrategias de generacion de datos](Pros-y-contras-Estrategia-generacion-datos)
 
 ---
 
