@@ -30,3 +30,9 @@
 - [Ventajas y desventajas Semana 8](Ventajas-desventajas-para-la-estrategia)
 
 ---
+
+#### Issues
+
+- [Issues](https://github.com/e-rativa/BDD-Semana-5/issues)
+
+---
