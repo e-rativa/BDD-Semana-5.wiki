@@ -7,5 +7,6 @@
 - Realización de pruebas automatizadas de reconocimiento para la aplicación.
 
 #### Desventaja
-- Correr las pruebas en diferentes sistemas operativos.
+- Las pruebas se corren en diferentes maquinas, con características diferentes, no se corren en el mismo sistema operativo.
+- Las pruebas se corren en diferentes maquinas, con características diferentes con procesamiento de data diferente.
 - No tenemos una maquina unificada para correr las pruebas.
