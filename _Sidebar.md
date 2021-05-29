@@ -26,5 +26,6 @@
 - [Resultados Semana 5](Resultados-obtenidos-Semana-5)
 - [Resultados Semana 6](Resultados-obtenidos-Semana-6)
 - [Resultados Semana 8](Resultados-obtenidos-Semana-8)
+- [Ventajas y desventajas Semana 8](Ventajas-desventajas-semana-8)
 
 ---
