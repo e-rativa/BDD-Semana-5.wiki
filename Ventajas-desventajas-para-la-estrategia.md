@@ -1,1 +1,1 @@
-## Ventajas, y desventajas del proceso de pruebas propuesto para la estrategia de las 8 semanas.
+### Ventajas, y desventajas del proceso de pruebas propuesto para la estrategia de las 8 semanas.
