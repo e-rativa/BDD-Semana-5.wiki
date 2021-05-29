@@ -29,3 +29,5 @@ En el siguiente enlace se puede encontrar el video con la explicacion de la estr
 - Se adicionan los resultado de las pruebas de la primera semana de estrategias o semana 8. [Resultados](Resultados-obtenidos-Semana-8)
 
 - Se adiciona las ventajas y desventajas de la utilizacion de las herramientas. [Enlace](Ventajas-desventajas-para-la-estrategia)
+
+- Adicion de los issues correspondiente de la ABP. [Issues](https://github.com/e-rativa/BDD-Semana-5/issues)
