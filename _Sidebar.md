@@ -10,10 +10,14 @@
 
 #### Analisis de herramientas
 
+- [Limitaciones de las herramientas](Limitaciones-de-las-herramientas)
 - [Pros y contras Kraken](Pros-y-contras-de-herramienta-Kraken)
 - [Pros y contras Cypress](Pros-y-contras-de-herramienta-Cypress)
 - [Pros y contras ResembleJS](Pros-y-contra-ResembleJS)
 - [Pros y contras BackStopJs](Pros-y-contras-BackStopJs)
+- [Pros y contras Monkeys]()
+- [Pros y contras Rippers]()
+- [Pros y contras Estrategias de generacion de datos]()
 
 ---
 
@@ -21,5 +25,6 @@
 
 - [Resultados Semana 5](Resultados-obtenidos-Semana-5)
 - [Resultados Semana 6](Resultados-obtenidos-Semana-6)
+- [Resultados Semana 8](Resultados-obtenidos-Semana-8)
 
 ---
