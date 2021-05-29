@@ -1,0 +1,1 @@
+#### Limitaciones de las herramientas utilizadas para pruebas de automatización
